@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.72",
+    "version":  "1.0.73",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -329,32 +329,32 @@
                      {
                          "origen":  "mods/mangolandia-estandarte-0.2.0.jar",
                          "destino":  "mods/mangolandia-estandarte-0.2.0.jar",
-                         "sha256":  "a3c9bcfaec983b2e56c053a9c90b2e56afa3d358dc0cd2567c97caf6d506138a",
-                         "tamano":  71004
+                         "sha256":  "cf12185a50528fb5c7879c16c19c634f9ba3918e8b895451399afa72f6f05317",
+                         "tamano":  47465
                      },
                      {
                          "origen":  "mods/mangolandia-foca-0.5.0.jar",
                          "destino":  "mods/mangolandia-foca-0.5.0.jar",
-                         "sha256":  "14b909798440579aef0c44fca181c74de3fb991e81aa05bb2204878ce301b1b7",
-                         "tamano":  608421
+                         "sha256":  "312d879a8ee5e7ab8d6a0917d44a75b85f2d5dca77a41fea7faa08db1726c013",
+                         "tamano":  608403
                      },
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "b2772593f2126ff86011c4c63cff5bfcab2533b51f0b49b91558703873d0c55e",
-                         "tamano":  2502054
+                         "sha256":  "093c7a650a6a553caf7c6f300d5cd617ff2de4156141375e8b6d9c42906afe48",
+                         "tamano":  3044516
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
                          "destino":  "mods/mangolandia-mangopad-0.1.0.jar",
-                         "sha256":  "473d3490699c7655ea059b847597417ce24d8b58740b3641a23cfcea7da0b053",
-                         "tamano":  323245
+                         "sha256":  "1ccd7aad080739d7c68c4763e8617987edb5e000507b6aec804ba0faab2dada3",
+                         "tamano":  887472
                      },
                      {
                          "origen":  "mods/mangolandia-manguitox-0.1.0.jar",
                          "destino":  "mods/mangolandia-manguitox-0.1.0.jar",
-                         "sha256":  "5ae052dc663df5c36b93be0898ec29e68ff487f85e0b335e1919d145a02f59b6",
-                         "tamano":  66870
+                         "sha256":  "8004ce22d5b9042faaed8beef2898827cee9419ebe6c2c396b4665c215375f6e",
+                         "tamano":  89252
                      },
                      {
                          "origen":  "mods/mangolandia-mapa-0.1.0.jar",
@@ -363,22 +363,16 @@
                          "tamano":  3415362
                      },
                      {
-                         "origen":  "mods/mangolandia-mercaderes-0.1.0.jar",
-                         "destino":  "mods/mangolandia-mercaderes-0.1.0.jar",
-                         "sha256":  "232d77621c0e10ac9cdac63112f90bf0a37aa9f9b7eadb5ca0134e7c7a7fba10",
-                         "tamano":  76286
-                     },
-                     {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
                          "sha256":  "1c87a6989dedae355546900e79441d3362f4b25a6a8629fa2741ff7d55e0d00f",
                          "tamano":  245294
                      },
                      {
-                         "origen":  "mods/mangolandia-npc-0.3.0.jar",
-                         "destino":  "mods/mangolandia-npc-0.3.0.jar",
-                         "sha256":  "f9a5820baca922367e7831b5fa6f4a55e09e305825fa61e0a8659ecc986a443f",
-                         "tamano":  138907
+                         "origen":  "mods/mangolandia-npc-0.3.1.jar",
+                         "destino":  "mods/mangolandia-npc-0.3.1.jar",
+                         "sha256":  "ff7e595298d1b2def3da1e8d5f0f31a3a5b1416792582e482dd982242c5674b0",
+                         "tamano":  149016
                      },
                      {
                          "origen":  "mods/mangolandia-pings-0.1.0.jar",
@@ -389,14 +383,14 @@
                      {
                          "origen":  "mods/mangolandia-portales-0.1.0.jar",
                          "destino":  "mods/mangolandia-portales-0.1.0.jar",
-                         "sha256":  "8113b12c8132c6c9fa5732a0304041bad49455d4ae54063a472e5991198cd1c4",
-                         "tamano":  168524
+                         "sha256":  "895817e3c6821be15f826303af7de9349ef76ef686f549f6f98d58e352482077",
+                         "tamano":  199699
                      },
                      {
                          "origen":  "mods/mangolandia-reliquias-0.1.0.jar",
                          "destino":  "mods/mangolandia-reliquias-0.1.0.jar",
-                         "sha256":  "811cd750ab850c60404b2e37553144f3de62a53bb149b06bfd9bb2c59d434822",
-                         "tamano":  325731
+                         "sha256":  "5a2555d3d16c1f00f5df85df2a8e02d6a39f96d34586ba5308168ce400247fe0",
+                         "tamano":  372677
                      },
                      {
                          "origen":  "mods/mangolandia-stream-0.1.0.jar",
