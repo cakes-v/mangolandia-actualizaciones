@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.73",
+    "version":  "1.0.74",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -207,12 +207,6 @@
                          "tamano":  123034
                      },
                      {
-                         "origen":  "mods/fieldguide-forge-1.20.1-1.8.3.jar",
-                         "destino":  "mods/fieldguide-forge-1.20.1-1.8.3.jar",
-                         "sha256":  "a93c9444c9a6e1d74a88075d78bed47857da5e3046ba6874c562977d00e1e82f",
-                         "tamano":  1084537
-                     },
-                     {
                          "origen":  "mods/Forge 1.20.1 Minecraft Middle Ages 0.0.5.jar",
                          "destino":  "mods/Forge 1.20.1 Minecraft Middle Ages 0.0.5.jar",
                          "sha256":  "217e69fe4429c25611cef0aa9372e0f319a317638ab54607b6c68157208ff753",
@@ -223,6 +217,12 @@
                          "destino":  "mods/fromtheshadowsreborn-2.825.jar",
                          "sha256":  "135e229fb087970c45ec34a914b88ca09fb417521acd9c2419d75461438626fd",
                          "tamano":  2655616
+                     },
+                     {
+                         "origen":  "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
+                         "destino":  "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
+                         "sha256":  "c4acf6fd3ce66ff28050dd9fdbff25c407f98a4911311ff3f59d651acccc9575",
+                         "tamano":  2397175
                      },
                      {
                          "origen":  "mods/geckolib-forge-1.20.1-4.8.3.jar",
@@ -267,16 +267,16 @@
                          "tamano":  145937
                      },
                      {
-                         "origen":  "mods/irons_lib-1.20.1-2.1.0.jar",
-                         "destino":  "mods/irons_lib-1.20.1-2.1.0.jar",
-                         "sha256":  "db4c7cc853c0ffb1d36a0f19af22c224a8608b2a55c747adc70fb44455baf097",
-                         "tamano":  428969
+                         "origen":  "mods/irons_lib-1.20.1-2.4.0.jar",
+                         "destino":  "mods/irons_lib-1.20.1-2.4.0.jar",
+                         "sha256":  "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d",
+                         "tamano":  1152936
                      },
                      {
-                         "origen":  "mods/irons_spellbooks-1.20.1-3.16.2.jar",
-                         "destino":  "mods/irons_spellbooks-1.20.1-3.16.2.jar",
-                         "sha256":  "b3a2cc3eac6990dd5badb845bb2e2b74ff89539bc54d793045ee1af6c70cd155",
-                         "tamano":  15554022
+                         "origen":  "mods/irons_spellbooks-1.20.1-3.16.4.jar",
+                         "destino":  "mods/irons_spellbooks-1.20.1-3.16.4.jar",
+                         "sha256":  "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c",
+                         "tamano":  15553271
                      },
                      {
                          "origen":  "mods/Jade-1.20.1-Forge-11.13.3.jar",
@@ -289,6 +289,12 @@
                          "destino":  "mods/jei-1.20.1-forge-15.20.0.134.jar",
                          "sha256":  "7cc9f12b02e5ab625933c67dac819ff873a7508728b66e6077b13704e98c478e",
                          "tamano":  1412399
+                     },
+                     {
+                         "origen":  "mods/kotlinforforge-4.12.0-all.jar",
+                         "destino":  "mods/kotlinforforge-4.12.0-all.jar",
+                         "sha256":  "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+                         "tamano":  7442998
                      },
                      {
                          "origen":  "mods/L_Enders_Cataclysm-3.16.jar",
@@ -341,8 +347,8 @@
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "093c7a650a6a553caf7c6f300d5cd617ff2de4156141375e8b6d9c42906afe48",
-                         "tamano":  3044516
+                         "sha256":  "14e0371b23329d3d24a4356e15f15a529b96a0c34efb966d86ac1e1e89ffa430",
+                         "tamano":  3199631
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
@@ -417,10 +423,10 @@
                          "tamano":  1246753
                      },
                      {
-                         "origen":  "mods/minecraft-comes-alive-7.6.28-beta.9+1.20.1-universal.jar",
-                         "destino":  "mods/minecraft-comes-alive-7.6.28-beta.9+1.20.1-universal.jar",
-                         "sha256":  "c7e5f9232c0ce50a8eb8fbc6bae23e2361c20ca60978c6bd3b269487b635312f",
-                         "tamano":  13898018
+                         "origen":  "mods/minecraft-comes-alive-7.7.3+1.20.1-universal.jar",
+                         "destino":  "mods/minecraft-comes-alive-7.7.3+1.20.1-universal.jar",
+                         "sha256":  "aab352ecb38392b380c1b6f7f767ea00a0224fa3a978cfeac292702156de63fe",
+                         "tamano":  13403497
                      },
                      {
                          "origen":  "mods/modernfix-forge-5.27.66+mc1.20.1.jar",
@@ -519,16 +525,22 @@
                          "tamano":  1235588
                      },
                      {
-                         "origen":  "mods/simplymore-forge-1.1.2.jar",
-                         "destino":  "mods/simplymore-forge-1.1.2.jar",
-                         "sha256":  "64a677040061d3875adabf16bba77cbfa92618033beb0880033f12a8a0f266e5",
-                         "tamano":  1545568
+                         "origen":  "mods/simplymore-forge-neoforge-1.1.4+1.20.1.jar",
+                         "destino":  "mods/simplymore-forge-neoforge-1.1.4+1.20.1.jar",
+                         "sha256":  "50a14bf8d1aad4a38843d5fa88db71a8a2aecf03c65a558bf4a56ce71a828e17",
+                         "tamano":  1570113
                      },
                      {
-                         "origen":  "mods/simplyswords-forge-1.56.0-1.20.1.jar",
-                         "destino":  "mods/simplyswords-forge-1.56.0-1.20.1.jar",
-                         "sha256":  "318f1c362b69db22324cc87307549643b795d7c57b652cebdc9d946f03a21c5f",
-                         "tamano":  15202091
+                         "origen":  "mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+                         "destino":  "mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+                         "sha256":  "642e385ffda914f1b9411f0a457fe5fb5e05aa160dc44392dec9a549c2bcec21",
+                         "tamano":  15765792
+                     },
+                     {
+                         "origen":  "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
+                         "destino":  "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
+                         "sha256":  "a50357b4982132522f48afc6fa625c453359390f8180e4c72f6288ecd46dee3c",
+                         "tamano":  5418741
                      },
                      {
                          "origen":  "mods/sophisticatedbackpacks-1.20.1-3.24.62.2017.jar",
@@ -577,12 +589,6 @@
                          "destino":  "mods/worldedit-mod-7.2.15.jar",
                          "sha256":  "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c",
                          "tamano":  5825402
-                     },
-                     {
-                         "origen":  "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
-                         "destino":  "mods/xaerominimap-forge-1.20.1-26.4.2.jar",
-                         "sha256":  "8143f332ed20a61a518692b42c793e021b6bd2d0d9d61cf3938fb9cfa07eb59c",
-                         "tamano":  2195245
                      },
                      {
                          "origen":  "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
