@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.77",
+    "version":  "1.0.78",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -353,8 +353,8 @@
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "2006507110c62395bc871224ed1c74da54e12e6dc43a0ff920f3ee04fc4aec38",
-                         "tamano":  5001832
+                         "sha256":  "d82108b09ddc5490b592c7af592f0ff0fa8df6d32c7063b6882f753517bf4d9d",
+                         "tamano":  5002355
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
