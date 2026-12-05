@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.79",
+    "version":  "1.0.80",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -353,8 +353,8 @@
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "ddfbb506bd0bed01943c9d40b9f4e1d152f9c05feeb6bfdc8a462ae31613a2da",
-                         "tamano":  5387440
+                         "sha256":  "9c82f1c9897af94e8a8da6be78d18b0f94c3654085d152e54c24c65e3f7e9777",
+                         "tamano":  5396539
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
@@ -383,8 +383,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "8500c4b35f41a2f90eaafed7cd1b517af9ce68d0397cd28e571e566a3f1c4d7e",
-                         "tamano":  403499
+                         "sha256":  "7087fb30f0961c7cfb9b6d09acdd730003249019bc6b411e2ef877f6700a2cdf",
+                         "tamano":  404250
                      },
                      {
                          "origen":  "mods/mangolandia-npc-0.3.1.jar",
