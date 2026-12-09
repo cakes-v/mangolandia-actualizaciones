@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.85",
+    "version":  "1.0.86",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -383,8 +383,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "4cc54e929568672345fa4992227e6fe511015c4730dddd352f4fa7d1b805c585",
-                         "tamano":  585907
+                         "sha256":  "8d3e82e1e1f99b314989dfb2771c72b7e955a7dc473804d0c99cc81d076414de",
+                         "tamano":  594469
                      },
                      {
                          "origen":  "mods/mangolandia-npc-0.3.1.jar",
