@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.82",
+    "version":  "1.0.83",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -335,8 +335,8 @@
                      {
                          "origen":  "mods/mangolandia-cine-0.1.0.jar",
                          "destino":  "mods/mangolandia-cine-0.1.0.jar",
-                         "sha256":  "9c27285182e5454cb725513db6cfdee0dc22c4eba8849c522bfefccd67a4177e",
-                         "tamano":  529542
+                         "sha256":  "a9d63a21e3fcdb0318f0302f00f4dcbecd120b5ed1067e237b438df263b4bf05",
+                         "tamano":  535535
                      },
                      {
                          "origen":  "mods/mangolandia-estandarte-0.2.0.jar",
@@ -383,8 +383,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "2207ae4b268dce8cbda443dc664fb5bcd52f6c5444046d82830eda52bbc70785",
-                         "tamano":  434907
+                         "sha256":  "3cbd32713ab197dbe3ba799bb93fa77d90e7c27eb6279c6aca0c3e3ae6e278c7",
+                         "tamano":  517358
                      },
                      {
                          "origen":  "mods/mangolandia-npc-0.3.1.jar",
