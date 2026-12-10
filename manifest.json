@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.90",
+    "version":  "1.0.91",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -353,8 +353,8 @@
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "9445e01a8110db4fb30a416f40de2b690db9ed1c1d3fa47cf9ec0819e135ba60",
-                         "tamano":  5515411
+                         "sha256":  "7c621b6761d9a541aea75963bd13139b2ab7c841d3582e1c33354ea654ca8f96",
+                         "tamano":  5524365
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
@@ -425,8 +425,8 @@
                      {
                          "origen":  "mods/mangolandia-trenes-0.1.0.jar",
                          "destino":  "mods/mangolandia-trenes-0.1.0.jar",
-                         "sha256":  "a5a1b271e2fa00d5135ee59f3fb3bc93fbb8ac07b3642343f5332c02e3969351",
-                         "tamano":  328978
+                         "sha256":  "b141c71f025126ea38b57fc4866bf540d9d95f946d28076d0078aa10b9ed8488",
+                         "tamano":  329396
                      },
                      {
                          "origen":  "mods/mangolandia-zonas-0.1.0.jar",
