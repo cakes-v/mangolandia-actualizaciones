@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.89",
+    "version":  "1.0.90",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -419,8 +419,8 @@
                      {
                          "origen":  "mods/mangolandia-tambor-0.1.0.jar",
                          "destino":  "mods/mangolandia-tambor-0.1.0.jar",
-                         "sha256":  "19a1e092cfaeefbc41f7738f2ee3d8ad7341fa8862dcce459709f3951ec58c28",
-                         "tamano":  540176
+                         "sha256":  "0ae5a9c9f8e615ca203b19e59dd210f306b54163d7de93f38c32b60017de5f3e",
+                         "tamano":  1141533
                      },
                      {
                          "origen":  "mods/mangolandia-trenes-0.1.0.jar",
