@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.87",
+    "version":  "1.0.88",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -129,12 +129,6 @@
                          "tamano":  88752
                      },
                      {
-                         "origen":  "mods/CraftTweaker-forge-1.20.1-14.0.60.jar",
-                         "destino":  "mods/CraftTweaker-forge-1.20.1-14.0.60.jar",
-                         "sha256":  "dbfe1d27c5ae9d7c191054430412794a5f245a466181f57dc9e278e4ee224981",
-                         "tamano":  3271742
-                     },
-                     {
                          "origen":  "mods/curios-forge-5.14.1+1.20.1.jar",
                          "destino":  "mods/curios-forge-5.14.1+1.20.1.jar",
                          "sha256":  "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
@@ -249,6 +243,12 @@
                          "tamano":  1204816
                      },
                      {
+                         "origen":  "mods/icys-better-horses-2.1.8-forge-1.20.1.jar",
+                         "destino":  "mods/icys-better-horses-2.1.8-forge-1.20.1.jar",
+                         "sha256":  "eb7bdbf9b9c053f26a5ecf5086a4aca27818ce82ee3f350e4ffced02a611ed4f",
+                         "tamano":  4031566
+                     },
+                     {
                          "origen":  "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
                          "destino":  "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
                          "sha256":  "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
@@ -359,8 +359,8 @@
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
                          "destino":  "mods/mangolandia-mangopad-0.1.0.jar",
-                         "sha256":  "1ccd7aad080739d7c68c4763e8617987edb5e000507b6aec804ba0faab2dada3",
-                         "tamano":  887472
+                         "sha256":  "3ddd14434ebc55251db8212307dca1db111c140e09d8a6a93d8de79f57b50f9c",
+                         "tamano":  895909
                      },
                      {
                          "origen":  "mods/mangolandia-manguitox-0.1.0.jar",
@@ -387,10 +387,10 @@
                          "tamano":  594469
                      },
                      {
-                         "origen":  "mods/mangolandia-npc-0.3.1.jar",
-                         "destino":  "mods/mangolandia-npc-0.3.1.jar",
-                         "sha256":  "ff7e595298d1b2def3da1e8d5f0f31a3a5b1416792582e482dd982242c5674b0",
-                         "tamano":  149016
+                         "origen":  "mods/mangolandia-npc-0.3.2.jar",
+                         "destino":  "mods/mangolandia-npc-0.3.2.jar",
+                         "sha256":  "a4275855707bf779372fb05dd522b6c587b352f93459281546f9d36cc0d910a5",
+                         "tamano":  152694
                      },
                      {
                          "origen":  "mods/mangolandia-pings-0.1.0.jar",
