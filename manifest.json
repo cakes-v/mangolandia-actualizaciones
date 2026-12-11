@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.93",
+    "version":  "1.0.94",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -347,8 +347,8 @@
                      {
                          "origen":  "mods/mangolandia-foca-0.5.0.jar",
                          "destino":  "mods/mangolandia-foca-0.5.0.jar",
-                         "sha256":  "312d879a8ee5e7ab8d6a0917d44a75b85f2d5dca77a41fea7faa08db1726c013",
-                         "tamano":  608403
+                         "sha256":  "d0328e19499fa1cf0056c95afef19274f9eacaadd6063b87bddaaa1dc81237f1",
+                         "tamano":  621033
                      },
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
@@ -359,8 +359,8 @@
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
                          "destino":  "mods/mangolandia-mangopad-0.1.0.jar",
-                         "sha256":  "3ca5f358101b2be0cdb9c5a27898573babee2511ad5cdfb64287502a54c44948",
-                         "tamano":  897864
+                         "sha256":  "0e26ac4f24843c89f1f1fb7aeffa730ed7a074b83d48fd03515647c4f3fbb903",
+                         "tamano":  2759658
                      },
                      {
                          "origen":  "mods/mangolandia-manguitox-0.1.0.jar",
@@ -383,8 +383,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "5e351b792ced5b049fb14a90572d47e43b23b76a32647bfad08072b2890ecfd0",
-                         "tamano":  638669
+                         "sha256":  "05ac22bc2c225806ecef27699ff973d4a4f99d201aa89ede8a4d4e81bd380304",
+                         "tamano":  697875
                      },
                      {
                          "origen":  "mods/mangolandia-npc-0.3.2.jar",
@@ -425,8 +425,8 @@
                      {
                          "origen":  "mods/mangolandia-trenes-0.1.0.jar",
                          "destino":  "mods/mangolandia-trenes-0.1.0.jar",
-                         "sha256":  "b141c71f025126ea38b57fc4866bf540d9d95f946d28076d0078aa10b9ed8488",
-                         "tamano":  329396
+                         "sha256":  "20a31edeb0d33ebdd5a57a47bbd259e993fbba66cf57f4e72de778be6c9f4530",
+                         "tamano":  329506
                      },
                      {
                          "origen":  "mods/mangolandia-zonas-0.1.0.jar",
@@ -499,6 +499,12 @@
                          "destino":  "mods/oculus-mc1.20.1-1.8.0.jar",
                          "sha256":  "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
                          "tamano":  2851119
+                     },
+                     {
+                         "origen":  "mods/p1neros-dialogue-lib-2.3.0.jar",
+                         "destino":  "mods/p1neros-dialogue-lib-2.3.0.jar",
+                         "sha256":  "a7050b148de4c8e558c1b83cf58385b15d6118771ae55b93d85fc11f0d6cbc4e",
+                         "tamano":  83337
                      },
                      {
                          "origen":  "mods/Patchouli-1.20.1-85-FORGE.jar",
