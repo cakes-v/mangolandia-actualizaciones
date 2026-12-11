@@ -629,8 +629,8 @@
                      {
                          "origen":  "config/mangolandia/servidor.properties",
                          "destino":  "config/mangolandia/servidor.properties",
-                         "sha256":  "1e2d3feead1250c326a292b55817cb30d030c435a6630beff98b6da8a6df5e03",
-                         "tamano":  32
+                         "sha256":  "4a53b21c0b451e72b9213980d5a86df5d89992c52b82dd1c241deb1bd7f7cdce",
+                         "tamano":  31
                      }
                  ]
 }
