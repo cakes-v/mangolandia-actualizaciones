@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.95",
+    "version":  "1.0.96",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -413,8 +413,8 @@
                      {
                          "origen":  "mods/mangolandia-reliquias-0.1.0.jar",
                          "destino":  "mods/mangolandia-reliquias-0.1.0.jar",
-                         "sha256":  "4519e773f8473c167882246487555f5355ebbc798a6c06fe4e8a784f0b75d35c",
-                         "tamano":  323757
+                         "sha256":  "f3ece8a09d7922cdba2d84b394428f06dd9b2ace721f50c398207b0619ce8ee3",
+                         "tamano":  323883
                      },
                      {
                          "origen":  "mods/mangolandia-stream-0.1.0.jar",
