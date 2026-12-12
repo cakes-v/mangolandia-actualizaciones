@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.98",
+    "version":  "1.0.99",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -365,8 +365,8 @@
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
                          "destino":  "mods/mangolandia-mangopad-0.1.0.jar",
-                         "sha256":  "22b5194357b5db63c583f807e6abe4b045940096bb91069b1b2de0ed45fb3c5d",
-                         "tamano":  2828095
+                         "sha256":  "85b1915ff0ef9e1ddce752914da441d862a4c39f8b1db0d4a93c173b6d71f0c7",
+                         "tamano":  2829530
                      },
                      {
                          "origen":  "mods/mangolandia-manguitox-0.1.0.jar",
