@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.104",
+    "version":  "1.0.105",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -383,8 +383,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "957882a754b0f0590faa458566e4fe4e218569a55c2dc14dd548d96fa6af817a",
-                         "tamano":  734610
+                         "sha256":  "e60f359bb1a394bdf8cfa696108faa2149547a709aead8151f5712103ceb9fb5",
+                         "tamano":  742514
                      },
                      {
                          "origen":  "mods/mangolandia-npc-0.3.2.jar",
@@ -425,8 +425,8 @@
                      {
                          "origen":  "mods/mangolandia-trenes-0.1.0.jar",
                          "destino":  "mods/mangolandia-trenes-0.1.0.jar",
-                         "sha256":  "20a31edeb0d33ebdd5a57a47bbd259e993fbba66cf57f4e72de778be6c9f4530",
-                         "tamano":  329506
+                         "sha256":  "7fecdcd1d3871f3475e08c9045ddbcaf00335f290f3d6ade34968ddbd855b9b1",
+                         "tamano":  339322
                      },
                      {
                          "origen":  "mods/mangolandia-zonas-0.1.0.jar",
