@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.102",
+    "version":  "1.0.103",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -411,10 +411,10 @@
                          "tamano":  324158
                      },
                      {
-                         "origen":  "mods/mangolandia-stream-0.1.0.jar",
-                         "destino":  "mods/mangolandia-stream-0.1.0.jar",
-                         "sha256":  "977c303d24a95e9635a5ecc08ad7795b2d2ad5f06e59e4a27499886da72b70e2",
-                         "tamano":  24161
+                         "origen":  "mods/mangolandia-stream-0.2.0.jar",
+                         "destino":  "mods/mangolandia-stream-0.2.0.jar",
+                         "sha256":  "2523616997007e032ad8a17b08a254a864123136fa7a169ed3579dddf0b28a77",
+                         "tamano":  116480
                      },
                      {
                          "origen":  "mods/mangolandia-tambor-0.1.0.jar",
