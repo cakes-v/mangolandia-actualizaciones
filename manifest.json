@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.110",
+    "version":  "1.0.111",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -15,10 +15,10 @@
                          "tamano":  26350793
                      },
                      {
-                         "origen":  "mods/alltheleaks-1.1.1+1.20.1-forge.jar",
-                         "destino":  "mods/alltheleaks-1.1.1+1.20.1-forge.jar",
-                         "sha256":  "7b8e945da294b745e6aed9f88f28e232a767e032d7c2b8137a8ef36421d9fb33",
-                         "tamano":  1187126
+                         "origen":  "mods/alltheleaks-1.1.6-1.20.1-forge.jar",
+                         "destino":  "mods/alltheleaks-1.1.6-1.20.1-forge.jar",
+                         "sha256":  "6f5ad3c243b7425e181a61e973d31c7c415dd467e49638d3c5c2ffd25142dca0",
+                         "tamano":  1274425
                      },
                      {
                          "origen":  "mods/architectury-9.2.14-forge.jar",
@@ -33,16 +33,16 @@
                          "tamano":  910075
                      },
                      {
-                         "origen":  "mods/Armor of the Ages-forge-1.20.1-1.3.15.jar",
-                         "destino":  "mods/Armor of the Ages-forge-1.20.1-1.3.15.jar",
-                         "sha256":  "1abfc254d0ec223e318bf822e6d396a7c694a65776a5cd9cbfb4b05c0f5aafc8",
-                         "tamano":  528949
+                         "origen":  "mods/Armor of the Ages-forge-1.20.1-1.3.16.jar",
+                         "destino":  "mods/Armor of the Ages-forge-1.20.1-1.3.16.jar",
+                         "sha256":  "88768aeb6b003f4644fa8aad34dd6105f0fa1a22a63859181450c42846c2199e",
+                         "tamano":  544410
                      },
                      {
-                         "origen":  "mods/astralordnance-0.1.0-beta.2-fix1-forge-1.20.1.jar",
-                         "destino":  "mods/astralordnance-0.1.0-beta.2-fix1-forge-1.20.1.jar",
-                         "sha256":  "e7b1c8a9b81df1225f3a9a4fb79e72d99b32d92e24b4b630dfea00afe7b36cc4",
-                         "tamano":  3460663
+                         "origen":  "mods/astralordnance-0.1.0-beta.9-forge-1.20.1.jar",
+                         "destino":  "mods/astralordnance-0.1.0-beta.9-forge-1.20.1.jar",
+                         "sha256":  "6c98f14fd3e61494c4cacf2b3363df6e9f02684317e072ffc977d662e8069852",
+                         "tamano":  13486622
                      },
                      {
                          "origen":  "mods/azurelib-neo-1.20.1-3.1.12.jar",
@@ -51,10 +51,10 @@
                          "tamano":  1066523
                      },
                      {
-                         "origen":  "mods/balm-forge-1.20.1-7.3.41-all.jar",
-                         "destino":  "mods/balm-forge-1.20.1-7.3.41-all.jar",
-                         "sha256":  "053205e3dac0d19fcff4aa3d4f5e4df48d3398b54d446d65fb918c520429e11a",
-                         "tamano":  559741
+                         "origen":  "mods/balm-forge-1.20.1-7.3.44.jar",
+                         "destino":  "mods/balm-forge-1.20.1-7.3.44.jar",
+                         "sha256":  "c9dc421214fa3eccdcd5ad4d8974a422acef09396f5ee0f6250ae44cf5902810",
+                         "tamano":  561741
                      },
                      {
                          "origen":  "mods/bettercombat-forge-1.9.0+1.20.1.jar",
@@ -75,16 +75,16 @@
                          "tamano":  11839865
                      },
                      {
-                         "origen":  "mods/cataclysm_compat_1.20.1-1.0.2.jar",
-                         "destino":  "mods/cataclysm_compat_1.20.1-1.0.2.jar",
-                         "sha256":  "0350c2ea731861f516c285ce668e6dce2958dc88d1e1edc9f53b31af7d584875",
-                         "tamano":  19288
+                         "origen":  "mods/cataclysm_compat-1.1.0.jar",
+                         "destino":  "mods/cataclysm_compat-1.1.0.jar",
+                         "sha256":  "52156899ba54132fd57b8bb737149afe9180041e99bb77cf4d2bfd8221ac0a09",
+                         "tamano":  40626
                      },
                      {
-                         "origen":  "mods/cataclysm_dimension-forge1.20.1-1.6.2.jar",
-                         "destino":  "mods/cataclysm_dimension-forge1.20.1-1.6.2.jar",
-                         "sha256":  "1666d567b095123de74fa1022d4dc6850cd04aae738dd6bf1e9707a39588ea4b",
-                         "tamano":  152827
+                         "origen":  "mods/cataclysm_dimension-forge1.20.1-1.7.1.jar",
+                         "destino":  "mods/cataclysm_dimension-forge1.20.1-1.7.1.jar",
+                         "sha256":  "e84e17f5f1a9809aff4ea35c481abfa3bfa9cd169e98421e92c6d39d0dc15f96",
+                         "tamano":  227809
                      },
                      {
                          "origen":  "mods/cataclysm_spellbooks-1.2.9-1.20.1-all.jar",
@@ -111,10 +111,10 @@
                          "tamano":  3185275
                      },
                      {
-                         "origen":  "mods/cloth-config-11.1.136-forge.jar",
-                         "destino":  "mods/cloth-config-11.1.136-forge.jar",
-                         "sha256":  "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
-                         "tamano":  1181413
+                         "origen":  "mods/cloth-config-11.1.165-forge.jar",
+                         "destino":  "mods/cloth-config-11.1.165-forge.jar",
+                         "sha256":  "fa3ffb5129951f8ad5066fe3f2a9003b491e2f82c5aae2094045f4b65421c4fc",
+                         "tamano":  1182234
                      },
                      {
                          "origen":  "mods/combatroll-forge-1.3.3+1.20.1.jar",
@@ -177,16 +177,16 @@
                          "tamano":  66883
                      },
                      {
-                         "origen":  "mods/fantasy_armor-forge-1.2.4-1.20.1.jar",
-                         "destino":  "mods/fantasy_armor-forge-1.2.4-1.20.1.jar",
-                         "sha256":  "60723448eb979d29da51bd6fe71e6ef1b695decd3d91da76f1e970664bf80693",
-                         "tamano":  544856
+                         "origen":  "mods/fantasy-armor-1.3.1-1.20.1-forge.jar",
+                         "destino":  "mods/fantasy-armor-1.3.1-1.20.1-forge.jar",
+                         "sha256":  "fb3414a098ff56c4dcc3d7e734183c3f064ef7e74c6e470d3a04ee435583bac8",
+                         "tamano":  589202
                      },
                      {
-                         "origen":  "mods/FarmersDelight-1.20.1-1.3.2.jar",
-                         "destino":  "mods/FarmersDelight-1.20.1-1.3.2.jar",
-                         "sha256":  "47aed94bb9192c4978fe199f9d3ca5895aeccfbe5b5a0869fdf3aa011c2641f7",
-                         "tamano":  3313327
+                         "origen":  "mods/FarmersDelight-1.20.1-1.3.4.jar",
+                         "destino":  "mods/FarmersDelight-1.20.1-1.3.4.jar",
+                         "sha256":  "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+                         "tamano":  3311051
                      },
                      {
                          "origen":  "mods/ferritecore-6.0.1-forge.jar",
@@ -201,10 +201,10 @@
                          "tamano":  2674406
                      },
                      {
-                         "origen":  "mods/fromtheshadowsreborn-2.825.jar",
-                         "destino":  "mods/fromtheshadowsreborn-2.825.jar",
-                         "sha256":  "135e229fb087970c45ec34a914b88ca09fb417521acd9c2419d75461438626fd",
-                         "tamano":  2655616
+                         "origen":  "mods/fromtheshadowsreborn-2.9.jar",
+                         "destino":  "mods/fromtheshadowsreborn-2.9.jar",
+                         "sha256":  "890701aeec9788f44b09594cfb71d95be82ac77c64150050cd9a95edf22ba73b",
+                         "tamano":  2588486
                      },
                      {
                          "origen":  "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
@@ -213,10 +213,10 @@
                          "tamano":  2397175
                      },
                      {
-                         "origen":  "mods/geckolib-forge-1.20.1-4.8.3.jar",
-                         "destino":  "mods/geckolib-forge-1.20.1-4.8.3.jar",
-                         "sha256":  "8b90e11871a58b63816e99c529e6c932bc88e6beb3fec97ad618e22217df3250",
-                         "tamano":  1039046
+                         "origen":  "mods/geckolib-forge-1.20.1-4.8.6.jar",
+                         "destino":  "mods/geckolib-forge-1.20.1-4.8.6.jar",
+                         "sha256":  "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+                         "tamano":  1045192
                      },
                      {
                          "origen":  "mods/globalpacks-forge-1.20.1-19.3.7.jar",
@@ -225,10 +225,10 @@
                          "tamano":  25101
                      },
                      {
-                         "origen":  "mods/gtbcs_spell_lib-1.5.0-1.20.1.jar",
-                         "destino":  "mods/gtbcs_spell_lib-1.5.0-1.20.1.jar",
-                         "sha256":  "33cf72f9863f1b601e9562a40f1bd3a15f799178dcd7918778e4df3ede3b921e",
-                         "tamano":  135012
+                         "origen":  "mods/gtbcs_spell_lib-3.2.0-1.20.1.jar",
+                         "destino":  "mods/gtbcs_spell_lib-3.2.0-1.20.1.jar",
+                         "sha256":  "f021c4ccb67da5e618a7d9d8fd3907963ac0cc365a5c5d69f7e216ad34079829",
+                         "tamano":  629018
                      },
                      {
                          "origen":  "mods/hazennstuff-watered-down-edition-1.1.2.jar",
@@ -243,10 +243,10 @@
                          "tamano":  4031566
                      },
                      {
-                         "origen":  "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
-                         "destino":  "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
-                         "sha256":  "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
-                         "tamano":  532063
+                         "origen":  "mods/ImmediatelyFast-Forge-1.5.6+1.20.4.jar",
+                         "destino":  "mods/ImmediatelyFast-Forge-1.5.6+1.20.4.jar",
+                         "sha256":  "fdf5728ac785c12e4dd7bf1c7b5be133ff6228674fe9ca56f5b445b775f75cc1",
+                         "tamano":  532088
                      },
                      {
                          "origen":  "mods/Incendium_1.20.x_v5.3.5.jar",
@@ -255,16 +255,16 @@
                          "tamano":  4638945
                      },
                      {
-                         "origen":  "mods/infernalmobs-1.20.1.11.jar",
-                         "destino":  "mods/infernalmobs-1.20.1.11.jar",
-                         "sha256":  "13e14b2bd709a6f95c1d8ec8b1b7118f619d68431b56c30019b9698433a831e5",
-                         "tamano":  145937
+                         "origen":  "mods/infernalmobs-1.20.1.12.jar",
+                         "destino":  "mods/infernalmobs-1.20.1.12.jar",
+                         "sha256":  "cf5fe0e45594e86e00a6519642b4d6f7a0298f97e21a193b760a0ea441e77742",
+                         "tamano":  141665
                      },
                      {
-                         "origen":  "mods/irons_lib-1.20.1-2.4.0.jar",
-                         "destino":  "mods/irons_lib-1.20.1-2.4.0.jar",
-                         "sha256":  "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d",
-                         "tamano":  1152936
+                         "origen":  "mods/irons_lib-1.20.1-2.5.0.jar",
+                         "destino":  "mods/irons_lib-1.20.1-2.5.0.jar",
+                         "sha256":  "7b2e15ab14e7b17a45ed77600ff2cede5c132f00c1cddc1a46368f7b17043968",
+                         "tamano":  1178616
                      },
                      {
                          "origen":  "mods/irons_spellbooks-1.20.1-3.16.4.jar",
@@ -273,10 +273,10 @@
                          "tamano":  15553271
                      },
                      {
-                         "origen":  "mods/Jade-1.20.1-Forge-11.13.3.jar",
-                         "destino":  "mods/Jade-1.20.1-Forge-11.13.3.jar",
-                         "sha256":  "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
-                         "tamano":  553487
+                         "origen":  "mods/Jade-1.20.1-Forge-11.13.4.jar",
+                         "destino":  "mods/Jade-1.20.1-Forge-11.13.4.jar",
+                         "sha256":  "4b9c7ca7794e728d003fb94b2e579a5bde6ec9cc3c2f965e1209876baab423d3",
+                         "tamano":  553523
                      },
                      {
                          "origen":  "mods/jei-1.20.1-forge-15.20.0.134.jar",
@@ -285,22 +285,22 @@
                          "tamano":  1412399
                      },
                      {
-                         "origen":  "mods/kotlinforforge-4.12.0-all.jar",
-                         "destino":  "mods/kotlinforforge-4.12.0-all.jar",
-                         "sha256":  "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
-                         "tamano":  7442998
+                         "origen":  "mods/kotlinforforge-4.13.0-all.jar",
+                         "destino":  "mods/kotlinforforge-4.13.0-all.jar",
+                         "sha256":  "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e",
+                         "tamano":  8131545
                      },
                      {
-                         "origen":  "mods/L_Enders_Cataclysm-3.16.jar",
-                         "destino":  "mods/L_Enders_Cataclysm-3.16.jar",
-                         "sha256":  "ac1028f4bfaa2629d80ce3c1f26e28ceec2e6f2aaaac3bb03dd8957856d2e7ca",
-                         "tamano":  127993805
+                         "origen":  "mods/L_Enders_Cataclysm-3.31.jar",
+                         "destino":  "mods/L_Enders_Cataclysm-3.31.jar",
+                         "sha256":  "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+                         "tamano":  73916104
                      },
                      {
-                         "origen":  "mods/lionfishapi-2.7.jar",
-                         "destino":  "mods/lionfishapi-2.7.jar",
-                         "sha256":  "aa3191415ca5263a86b7baedead2aeaffaa94f093dcd42381e4b258e450130e3",
-                         "tamano":  122522
+                         "origen":  "mods/lionfishapi-3.0.jar",
+                         "destino":  "mods/lionfishapi-3.0.jar",
+                         "sha256":  "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+                         "tamano":  101931
                      },
                      {
                          "origen":  "mods/lootr-forge-1.20-0.7.35.94.jar",
@@ -353,7 +353,7 @@
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "e505a9d13cb499d5d28595437dd7efb6f5138af822ba3fa8795cee1948a3a8f2",
+                         "sha256":  "9cb5d4ba09bab4e676f12a115c921491591be214667ee42fe5574b8639c2994b",
                          "tamano":  5534751
                      },
                      {
@@ -405,6 +405,12 @@
                          "tamano":  199699
                      },
                      {
+                         "origen":  "mods/mangolandia-puente-0.1.0.jar",
+                         "destino":  "mods/mangolandia-puente-0.1.0.jar",
+                         "sha256":  "438f1c944191f3ebfde9dbbdb02308135fb93c567f93f8e34bdc004dcf705fc2",
+                         "tamano":  6465
+                     },
+                     {
                          "origen":  "mods/mangolandia-reliquias-0.1.0.jar",
                          "destino":  "mods/mangolandia-reliquias-0.1.0.jar",
                          "sha256":  "ce802f1a31700257846f940e517d54243aecb49b23d2f90f9e2d1eae762ab377",
@@ -447,10 +453,10 @@
                          "tamano":  13403497
                      },
                      {
-                         "origen":  "mods/modernfix-forge-5.27.66+mc1.20.1.jar",
-                         "destino":  "mods/modernfix-forge-5.27.66+mc1.20.1.jar",
-                         "sha256":  "7db0c735b9037937757dcc9d40e0b6e2dee5f01336096e1a3a2a371ed0cfda4d",
-                         "tamano":  1002234
+                         "origen":  "mods/modernfix-forge-5.28.10+mc1.20.1.jar",
+                         "destino":  "mods/modernfix-forge-5.28.10+mc1.20.1.jar",
+                         "sha256":  "794307d2311cc5b7b8059b31cf54539dc84059dabf4ca584134458d1a87a6d36",
+                         "tamano":  1045859
                      },
                      {
                          "origen":  "mods/morehitboxes-forge-1.20.1-1.9.2.jar",
@@ -489,10 +495,10 @@
                          "tamano":  218152
                      },
                      {
-                         "origen":  "mods/OctoLib-FORGE-0.5.0.1+1.20.1.jar",
-                         "destino":  "mods/OctoLib-FORGE-0.5.0.1+1.20.1.jar",
-                         "sha256":  "5bb146c691f2c5054752f006a61aab6335ecb1cd9718a9643733de5367971047",
-                         "tamano":  424035
+                         "origen":  "mods/OctoLib-FORGE-0.5.0.2+1.20.1.jar",
+                         "destino":  "mods/OctoLib-FORGE-0.5.0.2+1.20.1.jar",
+                         "sha256":  "ba29d707cb19c718f39a035218bab3f72046f734943a9be5d30efff82345b259",
+                         "tamano":  425388
                      },
                      {
                          "origen":  "mods/oculus-mc1.20.1-1.8.0.jar",
@@ -519,10 +525,10 @@
                          "tamano":  181437
                      },
                      {
-                         "origen":  "mods/PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
-                         "destino":  "mods/PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
-                         "sha256":  "f3077a9f817629b8e8929c1951042d1a1adc62d30b72adebd54d2b074a4faf4f",
-                         "tamano":  1342987
+                         "origen":  "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+                         "destino":  "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+                         "sha256":  "103f1d46c16023e346802a9b2024db885cf8dc3a43ee5106bcd5ed8165073efd",
+                         "tamano":  1790007
                      },
                      {
                          "origen":  "mods/quantified api-omni-2.2.0.jar",
@@ -579,10 +585,10 @@
                          "tamano":  1622705
                      },
                      {
-                         "origen":  "mods/tombstone-1.20.1-9.1.3.jar",
-                         "destino":  "mods/tombstone-1.20.1-9.1.3.jar",
-                         "sha256":  "9ecfa6768aee0e4f344d866ae51809d34ca5bffcbf9b444b4239419751d259b8",
-                         "tamano":  2581467
+                         "origen":  "mods/tombstone-1.20.1-9.1.5.jar",
+                         "destino":  "mods/tombstone-1.20.1-9.1.5.jar",
+                         "sha256":  "b610a465ac5bffa8142076324946a59ab4b662affec7c25ddcb4ece9e33d6497",
+                         "tamano":  2560746
                      },
                      {
                          "origen":  "mods/torchmaster-20.1.9.jar",
@@ -597,10 +603,10 @@
                          "tamano":  4941878
                      },
                      {
-                         "origen":  "mods/waystones-forge-1.20.1-14.1.20.jar",
-                         "destino":  "mods/waystones-forge-1.20.1-14.1.20.jar",
-                         "sha256":  "5ecc6535596b5954f6293224be6b35805c64f4d4aedc2b9e32d9508dd529cabd",
-                         "tamano":  533738
+                         "origen":  "mods/waystones-forge-1.20.1-14.1.21.jar",
+                         "destino":  "mods/waystones-forge-1.20.1-14.1.21.jar",
+                         "sha256":  "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80",
+                         "tamano":  536782
                      },
                      {
                          "origen":  "mods/witherreincarnated-1.20.1-1.0.5.jar",
