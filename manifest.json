@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.111",
+    "version":  "1.0.112",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -347,7 +347,7 @@
                      {
                          "origen":  "mods/mangolandia-foca-0.5.0.jar",
                          "destino":  "mods/mangolandia-foca-0.5.0.jar",
-                         "sha256":  "4cb3a1ffb687dac0d7168fd895a3399b2143218d2838c6ae08be5562f4caaadf",
+                         "sha256":  "8cc999ebbe9fde64f9acb54bba4e3709f023ac5fb7924f94964732fcf8aeedbe",
                          "tamano":  617619
                      },
                      {
@@ -383,8 +383,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "e042e8b63f07f344164490cba6bf14c4c97c1963be7aa2e53d59bfab1ef32c7f",
-                         "tamano":  869954
+                         "sha256":  "4451ee16a404e5ed3adbf9a93708f833845f5256248f2bc815cb02c42dd25133",
+                         "tamano":  1011633
                      },
                      {
                          "origen":  "mods/mangolandia-npc-0.3.2.jar",
@@ -437,14 +437,20 @@
                      {
                          "origen":  "mods/mangolandia-zonas-0.1.0.jar",
                          "destino":  "mods/mangolandia-zonas-0.1.0.jar",
-                         "sha256":  "2894889f3f5283cfb856628ec5094d9ed7043c191cfb006ffdcf60c88b4488f8",
-                         "tamano":  34485
+                         "sha256":  "29bd6b45e9efe63e74c9d69c352ea5e8a28267fecd974e0628f20a158253c814",
+                         "tamano":  34995
                      },
                      {
                          "origen":  "mods/mcw-doors-1.1.5-mc1.20.1forge.jar",
                          "destino":  "mods/mcw-doors-1.1.5-mc1.20.1forge.jar",
                          "sha256":  "e975bdd5ed1d680e37fb2a6cda4f4eb5c42a837fa24b0cddabe7688df42c10af",
                          "tamano":  1246753
+                     },
+                     {
+                         "origen":  "mods/medievalfurnishings-1.20.1-0.1.41-multiloader.jar",
+                         "destino":  "mods/medievalfurnishings-1.20.1-0.1.41-multiloader.jar",
+                         "sha256":  "d518fbecc3ced9ea8fffefd03666133dc65d27d1997eee36132cccc6f3dd434a",
+                         "tamano":  24026360
                      },
                      {
                          "origen":  "mods/minecraft-comes-alive-7.7.3+1.20.1-universal.jar",
