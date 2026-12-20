@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.114",
+    "version":  "1.0.115",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -401,8 +401,8 @@
                      {
                          "origen":  "mods/mangolandia-puente-0.1.0.jar",
                          "destino":  "mods/mangolandia-puente-0.1.0.jar",
-                         "sha256":  "438f1c944191f3ebfde9dbbdb02308135fb93c567f93f8e34bdc004dcf705fc2",
-                         "tamano":  6465
+                         "sha256":  "36bf4e1aeb4dcd34c58c0d2f43988f477c53271fff8e15ccedc3937008f5cadc",
+                         "tamano":  29649
                      },
                      {
                          "origen":  "mods/mangolandia-reliquias-0.1.0.jar",
