@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.115",
+    "version":  "1.0.116",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -145,12 +145,6 @@
                          "destino":  "mods/diorama-0.6.0-forge-1.20.1.jar",
                          "sha256":  "fc26afe63b7593a713673a363f81a3b46b6ac28efb4eb4361d912dde393233f6",
                          "tamano":  1407972
-                     },
-                     {
-                         "origen":  "mods/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-                         "destino":  "mods/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-                         "sha256":  "a537a71171d935540b56b7598d0de2c106f6f5026336c713d89a1d9ea0ea14e3",
-                         "tamano":  27700542
                      },
                      {
                          "origen":  "mods/dungeons_and_combat-1.2.4-forge-1.20.1.jar",
@@ -401,8 +395,8 @@
                      {
                          "origen":  "mods/mangolandia-puente-0.1.0.jar",
                          "destino":  "mods/mangolandia-puente-0.1.0.jar",
-                         "sha256":  "36bf4e1aeb4dcd34c58c0d2f43988f477c53271fff8e15ccedc3937008f5cadc",
-                         "tamano":  29649
+                         "sha256":  "c008a4c25cf7949a62ecfc80ff6e9cd1ede05c78f802d10d004a767a313ea5f0",
+                         "tamano":  29702
                      },
                      {
                          "origen":  "mods/mangolandia-reliquias-0.1.0.jar",
@@ -477,10 +471,10 @@
                          "tamano":  1335037
                      },
                      {
-                         "origen":  "mods/mutantmore-1.20.1-early_access-2.0.0.jar",
-                         "destino":  "mods/mutantmore-1.20.1-early_access-2.0.0.jar",
-                         "sha256":  "8cc7dc53ce0b7f5a0290a96e4cce210accc1f479a8c5ccbd8ae21fbfa8cb1f31",
-                         "tamano":  18499136
+                         "origen":  "mods/mutantmore-1.20.1-early_access-2.0.0-mangolandia.jar",
+                         "destino":  "mods/mutantmore-1.20.1-early_access-2.0.0-mangolandia.jar",
+                         "sha256":  "4beb40b90a31411d4fcd9fec9381e698195e78327de991a386360510008cc886",
+                         "tamano":  18483311
                      },
                      {
                          "origen":  "mods/Nether Travel Ticket 1.6 forge-1.20.1.jar",
