@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.119",
+    "version":  "1.0.120",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -353,8 +353,8 @@
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
                          "destino":  "mods/mangolandia-mangopad-0.1.0.jar",
-                         "sha256":  "889c5610747467d49e45df159cde013c8d7f63d48e921b8c22875a4c13cc222c",
-                         "tamano":  2953119
+                         "sha256":  "9a7e0a75bca88866d0db3a0c7caabe2552b376dfaaafcac32af9f13407d94358",
+                         "tamano":  2955793
                      },
                      {
                          "origen":  "mods/mangolandia-manguitox-0.1.0.jar",
@@ -377,8 +377,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "06b115cf8c54bc3d666b32ab7b75891b409297639530d5d5e7f99a7931dee196",
-                         "tamano":  1069516
+                         "sha256":  "28bc983f9d7bc5bf4f4592bdf4ddcf09dac7a618d1945ab23c5da53c31f30c35",
+                         "tamano":  1069536
                      },
                      {
                          "origen":  "mods/mangolandia-pings-0.1.0.jar",
