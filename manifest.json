@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.122",
+    "version":  "1.0.123",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -377,8 +377,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "4d027cb2e4b39779248fb36c9d9105b57d4ab13aa24d1fd1af7b00089644f618",
-                         "tamano":  1097482
+                         "sha256":  "d2e8f744de5c60041bc3ab29d1e3056d70177729e1d890d5df9f8425039acd2c",
+                         "tamano":  1099411
                      },
                      {
                          "origen":  "mods/mangolandia-pings-0.1.0.jar",
@@ -403,6 +403,12 @@
                          "destino":  "mods/mangolandia-reliquias-0.1.0.jar",
                          "sha256":  "ce802f1a31700257846f940e517d54243aecb49b23d2f90f9e2d1eae762ab377",
                          "tamano":  324158
+                     },
+                     {
+                         "origen":  "mods/mangolandia-spawners-0.1.0.jar",
+                         "destino":  "mods/mangolandia-spawners-0.1.0.jar",
+                         "sha256":  "fa23a450aca06545966e5fc8bf4630b95adbbd907d23ea28a136b8fdb2eda9a2",
+                         "tamano":  79106
                      },
                      {
                          "origen":  "mods/mangolandia-stream-0.2.2.jar",
