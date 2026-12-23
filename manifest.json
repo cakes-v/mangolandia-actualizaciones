@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.130",
+    "version":  "1.0.131",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -327,6 +327,12 @@
                          "tamano":  893298
                      },
                      {
+                         "origen":  "mods/mangolandia-cuadros-0.1.0.jar",
+                         "destino":  "mods/mangolandia-cuadros-0.1.0.jar",
+                         "sha256":  "a04e76ac8ec951530c6a1f6116ac38ef5d2a359821571c4e773018e9c3b806e8",
+                         "tamano":  776998
+                     },
+                     {
                          "origen":  "mods/mangolandia-efectos-0.1.0.jar",
                          "destino":  "mods/mangolandia-efectos-0.1.0.jar",
                          "sha256":  "d80fda85a20a3aadcf9cd7ef52ed63f89e3c051ea3fd5d5eb74490373bfaa008",
@@ -339,10 +345,10 @@
                          "tamano":  47465
                      },
                      {
-                         "origen":  "mods/mangolandia-flechas-0.1.0.jar",
-                         "destino":  "mods/mangolandia-flechas-0.1.0.jar",
-                         "sha256":  "7a54a174aa7dd6f27b8035e0709127a4bcb98986262d1eec72cc43fe783cf9cd",
-                         "tamano":  93244
+                         "origen":  "mods/mangolandia-flechas-0.2.0.jar",
+                         "destino":  "mods/mangolandia-flechas-0.2.0.jar",
+                         "sha256":  "50e7a43eba7c792b0e98db709b33d2ed5b72eff6b1857895010a6842d6b952c3",
+                         "tamano":  547455
                      },
                      {
                          "origen":  "mods/mangolandia-foca-0.5.0.jar",
@@ -387,6 +393,12 @@
                          "tamano":  1250209
                      },
                      {
+                         "origen":  "mods/mangolandia-navidad-0.2.0.jar",
+                         "destino":  "mods/mangolandia-navidad-0.2.0.jar",
+                         "sha256":  "caaa1b52d49031684d8cd01d3170beccdef8115a216bcdbbc8ab2cd081720a52",
+                         "tamano":  1900369
+                     },
+                     {
                          "origen":  "mods/mangolandia-pings-0.1.0.jar",
                          "destino":  "mods/mangolandia-pings-0.1.0.jar",
                          "sha256":  "5c1196e9fddfb6b05beca738eea744715e8154bd7a31d6f4e24c05c3c6df9f9f",
@@ -403,6 +415,12 @@
                          "destino":  "mods/mangolandia-puente-0.1.0.jar",
                          "sha256":  "c008a4c25cf7949a62ecfc80ff6e9cd1ede05c78f802d10d004a767a313ea5f0",
                          "tamano":  29702
+                     },
+                     {
+                         "origen":  "mods/mangolandia-radio-0.1.0.jar",
+                         "destino":  "mods/mangolandia-radio-0.1.0.jar",
+                         "sha256":  "5ca595d6d6e3db1d3b1349c55efec1018436454f6a8e3e19f3737d3d1bef0c7c",
+                         "tamano":  524967
                      },
                      {
                          "origen":  "mods/mangolandia-reliquias-0.1.0.jar",
