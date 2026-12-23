@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.128",
+    "version":  "1.0.129",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -353,8 +353,8 @@
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "b21fa19ab78e2fb8cab0b30d7fdea4f694885e3d958db61ac507ca8d89ec56e1",
-                         "tamano":  5542366
+                         "sha256":  "c66e35f5a9e469bd64165504e5c72b3cdde0f7186abee687ecd189be17759712",
+                         "tamano":  7566385
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
@@ -383,8 +383,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "39a6a3a4d2651f74801882767f6217152ff650ae969a960109175a59e97a5862",
-                         "tamano":  1144201
+                         "sha256":  "b347abfd2f6e02a90d9f4000bcfc3f39cae0f64a85ef70dbc7dc262cd46afbfa",
+                         "tamano":  1250209
                      },
                      {
                          "origen":  "mods/mangolandia-pings-0.1.0.jar",
@@ -417,10 +417,10 @@
                          "tamano":  79959
                      },
                      {
-                         "origen":  "mods/mangolandia-stream-0.2.2.jar",
-                         "destino":  "mods/mangolandia-stream-0.2.2.jar",
-                         "sha256":  "b1f39dad9522523b985edc9eeeed9f7c4a51792243c8e20b7d19a574f73588e2",
-                         "tamano":  117400
+                         "origen":  "mods/mangolandia-stream-0.2.3.jar",
+                         "destino":  "mods/mangolandia-stream-0.2.3.jar",
+                         "sha256":  "340787bbffbadd413196eae3b87700ba2f3b93142eed4599d1e2fd17519c90a4",
+                         "tamano":  127544
                      },
                      {
                          "origen":  "mods/mangolandia-tambor-0.1.0.jar",
