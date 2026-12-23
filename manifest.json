@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.127",
+    "version":  "1.0.128",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -353,8 +353,8 @@
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "0f4cf0e50583eaeb5fa2a3b92d321e8aaf1f7d645223b42be37a29f8977f4ccc",
-                         "tamano":  5535096
+                         "sha256":  "b21fa19ab78e2fb8cab0b30d7fdea4f694885e3d958db61ac507ca8d89ec56e1",
+                         "tamano":  5542366
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.1.0.jar",
@@ -371,8 +371,8 @@
                      {
                          "origen":  "mods/mangolandia-mapa-0.1.0.jar",
                          "destino":  "mods/mangolandia-mapa-0.1.0.jar",
-                         "sha256":  "8fb0a6bed379838f78a6b6c6d2a119f6b05279f59c21f914a773d13caea1a4e0",
-                         "tamano":  5708025
+                         "sha256":  "8b33bd3bb0b5e01fa0cec728c2650f356b2bd8fe8198562f44ccdd42c8e7ad20",
+                         "tamano":  5708131
                      },
                      {
                          "origen":  "mods/mangolandia-minerales-0.1.0.jar",
@@ -383,8 +383,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "0c96e53afd9d09a282abd4c87e0629276b8dbe647186ccc268c3a6cb31a4b8ac",
-                         "tamano":  1138717
+                         "sha256":  "39a6a3a4d2651f74801882767f6217152ff650ae969a960109175a59e97a5862",
+                         "tamano":  1144201
                      },
                      {
                          "origen":  "mods/mangolandia-pings-0.1.0.jar",
