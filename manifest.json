@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.134",
+    "version":  "1.0.135",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -327,10 +327,10 @@
                          "tamano":  893298
                      },
                      {
-                         "origen":  "mods/mangolandia-cuadros-0.5.0.jar",
-                         "destino":  "mods/mangolandia-cuadros-0.5.0.jar",
-                         "sha256":  "77d9c6515839bceb6a520282c4aa4cfb1f123f9058cd6bc92a70c45692e9fce4",
-                         "tamano":  854251
+                         "origen":  "mods/mangolandia-cuadros-0.7.0.jar",
+                         "destino":  "mods/mangolandia-cuadros-0.7.0.jar",
+                         "sha256":  "2661f124f873b56e184035e8c36808e5aaf31ddebdcfc2d68bb4e18ccea78c0f",
+                         "tamano":  856345
                      },
                      {
                          "origen":  "mods/mangolandia-efectos-0.1.0.jar",
@@ -363,10 +363,10 @@
                          "tamano":  7566385
                      },
                      {
-                         "origen":  "mods/mangolandia-mangopad-0.4.1.jar",
-                         "destino":  "mods/mangolandia-mangopad-0.4.1.jar",
-                         "sha256":  "5711ae506324ee252b1b166d6d1f49580f64674919bf87c3b2c9de4a69ae44fb",
-                         "tamano":  3049863
+                         "origen":  "mods/mangolandia-mangopad-0.4.2.jar",
+                         "destino":  "mods/mangolandia-mangopad-0.4.2.jar",
+                         "sha256":  "3b2dd24099e54aad7c3839da225399eaef6e07e36421ff1dfe9d5b0942fb624e",
+                         "tamano":  3051530
                      },
                      {
                          "origen":  "mods/mangolandia-manguitox-0.1.0.jar",
