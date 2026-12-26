@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.138",
+    "version":  "1.0.139",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -55,6 +55,12 @@
                          "destino":  "mods/balm-forge-1.20.1-7.3.44.jar",
                          "sha256":  "c9dc421214fa3eccdcd5ad4d8974a422acef09396f5ee0f6250ae44cf5902810",
                          "tamano":  561741
+                     },
+                     {
+                         "origen":  "mods/bendy-lib-forge-4.0.0.jar",
+                         "destino":  "mods/bendy-lib-forge-4.0.0.jar",
+                         "sha256":  "dd4af8f403fc9b2f1250144c4b6cb89ea46114be50e6fa00a6c9162cfc870b2b",
+                         "tamano":  50745
                      },
                      {
                          "origen":  "mods/bettercombat-forge-1.9.0+1.20.1.jar",
@@ -315,10 +321,10 @@
                          "tamano":  766268
                      },
                      {
-                         "origen":  "mods/mangolandia-cartas-0.2.0.jar",
-                         "destino":  "mods/mangolandia-cartas-0.2.0.jar",
-                         "sha256":  "a84fbd0e3fa171e75346fc752683ce95aafc3fd74036698c2f8dfc35039199d5",
-                         "tamano":  1936409
+                         "origen":  "mods/mangolandia-cartas-0.2.1.jar",
+                         "destino":  "mods/mangolandia-cartas-0.2.1.jar",
+                         "sha256":  "e62926c4a6c479b5c29444a37f9355e9a9495d4a1189cfe40157899fc6e2217c",
+                         "tamano":  1956888
                      },
                      {
                          "origen":  "mods/mangolandia-cine-0.1.0.jar",
@@ -351,10 +357,16 @@
                          "tamano":  548459
                      },
                      {
-                         "origen":  "mods/mangolandia-foca-0.5.0.jar",
-                         "destino":  "mods/mangolandia-foca-0.5.0.jar",
-                         "sha256":  "a3a5c0ec4973342f372f792c761647b4077ccbcbd6a426d6ccc8c8290761469a",
-                         "tamano":  647135
+                         "origen":  "mods/mangolandia-foca-0.6.0.jar",
+                         "destino":  "mods/mangolandia-foca-0.6.0.jar",
+                         "sha256":  "86f4efc8d30357b33dbd8ee1c9ddb2a42521ccfa09015cf78d9c2267a3b0683b",
+                         "tamano":  786620
+                     },
+                     {
+                         "origen":  "mods/mangolandia-gestos-0.1.0.jar",
+                         "destino":  "mods/mangolandia-gestos-0.1.0.jar",
+                         "sha256":  "22d549cb4db83db4ac41cf55fb37962606c9abb5626cad72f5fdf7cb8016e93e",
+                         "tamano":  1505784
                      },
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
@@ -393,10 +405,10 @@
                          "tamano":  1456044
                      },
                      {
-                         "origen":  "mods/mangolandia-navidad-0.3.0.jar",
-                         "destino":  "mods/mangolandia-navidad-0.3.0.jar",
-                         "sha256":  "83423880a1e0b8dd670574d4b477a118a3b47bb36b84b9fa8b705383c1c7ad3a",
-                         "tamano":  1900091
+                         "origen":  "mods/mangolandia-navidad-0.4.0.jar",
+                         "destino":  "mods/mangolandia-navidad-0.4.0.jar",
+                         "sha256":  "7903018dbe93cac4de30e414d74f167e5db8b83b318e3b8fab9510eea5e7ddc1",
+                         "tamano":  2345080
                      },
                      {
                          "origen":  "mods/mangolandia-pings-0.1.0.jar",
