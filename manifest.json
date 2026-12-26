@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.139",
+    "version":  "1.0.140",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -329,8 +329,8 @@
                      {
                          "origen":  "mods/mangolandia-cine-0.1.0.jar",
                          "destino":  "mods/mangolandia-cine-0.1.0.jar",
-                         "sha256":  "40d10cc3dce7d0e6c187208ffdea5d16ce1ddef8ef8e7fa7c95b54b8ef022951",
-                         "tamano":  925088
+                         "sha256":  "27a413c7c34b07d0f98281f704ec34777fed0bf381870dd12a3178f2511bafea",
+                         "tamano":  4793850
                      },
                      {
                          "origen":  "mods/mangolandia-cuadros-0.8.0.jar",
@@ -371,8 +371,8 @@
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "6296a7477cf64fb998e97bd845ae4a219f3d560796c03a0ddf214c520a953dd8",
-                         "tamano":  41780502
+                         "sha256":  "07b989b91172f532ea229dc4e214b249b26107a4ac6b36ab3b67ae2ad698d593",
+                         "tamano":  48505999
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.4.3.jar",
@@ -401,8 +401,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "1f06c315e3eaa095c4bf76cb49ea668ec1764d2491f0ff2f16daebb13df71d98",
-                         "tamano":  1456044
+                         "sha256":  "e325a29928b25416954f78370a1744ad6197ac799b001c1b1ff1223d0f5e1761",
+                         "tamano":  1462753
                      },
                      {
                          "origen":  "mods/mangolandia-navidad-0.4.0.jar",
