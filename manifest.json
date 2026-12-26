@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.137",
+    "version":  "1.0.138",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -315,10 +315,10 @@
                          "tamano":  766268
                      },
                      {
-                         "origen":  "mods/mangolandia-cartas-0.1.0.jar",
-                         "destino":  "mods/mangolandia-cartas-0.1.0.jar",
-                         "sha256":  "56e2fa6f3ef7bea46158e8bb3cb496bf6f3d75fbc1ca45d8dbb3ba766245a015",
-                         "tamano":  1031996
+                         "origen":  "mods/mangolandia-cartas-0.2.0.jar",
+                         "destino":  "mods/mangolandia-cartas-0.2.0.jar",
+                         "sha256":  "a84fbd0e3fa171e75346fc752683ce95aafc3fd74036698c2f8dfc35039199d5",
+                         "tamano":  1936409
                      },
                      {
                          "origen":  "mods/mangolandia-cine-0.1.0.jar",
