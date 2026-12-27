@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.143",
+    "version":  "1.0.144",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -321,10 +321,10 @@
                          "tamano":  766268
                      },
                      {
-                         "origen":  "mods/mangolandia-cartas-0.2.1.jar",
-                         "destino":  "mods/mangolandia-cartas-0.2.1.jar",
-                         "sha256":  "e62926c4a6c479b5c29444a37f9355e9a9495d4a1189cfe40157899fc6e2217c",
-                         "tamano":  1956888
+                         "origen":  "mods/mangolandia-cartas-0.2.2.jar",
+                         "destino":  "mods/mangolandia-cartas-0.2.2.jar",
+                         "sha256":  "3058a854732a0639b51d272261602b6d74eb7bc66ca27de855e8b31b5ed05d90",
+                         "tamano":  1988411
                      },
                      {
                          "origen":  "mods/mangolandia-cine-0.1.0.jar",
@@ -399,6 +399,12 @@
                          "tamano":  115131
                      },
                      {
+                         "origen":  "mods/mangolandia-minijuegos-0.1.0.jar",
+                         "destino":  "mods/mangolandia-minijuegos-0.1.0.jar",
+                         "sha256":  "95b1650834c09b30aa163d15bb5c5c6e1e6ebc7ae148833b26d0f9ce4ed7c8c3",
+                         "tamano":  2122702
+                     },
+                     {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
                          "sha256":  "27199bf8693a4009f73accebac8c0d85160de65345d110d03b4cd89f274540bb",
@@ -429,10 +435,10 @@
                          "tamano":  29702
                      },
                      {
-                         "origen":  "mods/mangolandia-radio-0.2.0.jar",
-                         "destino":  "mods/mangolandia-radio-0.2.0.jar",
-                         "sha256":  "fba62a06e282d371741e8d57ea571b288888786747b40e738e53f20401e6804e",
-                         "tamano":  530287
+                         "origen":  "mods/mangolandia-radio-0.3.0.jar",
+                         "destino":  "mods/mangolandia-radio-0.3.0.jar",
+                         "sha256":  "726e019930b1303f39df7e8decb6a5f0bc44bbea8f780c339de1dff61f8a0379",
+                         "tamano":  534936
                      },
                      {
                          "origen":  "mods/mangolandia-reliquias-0.1.0.jar",
