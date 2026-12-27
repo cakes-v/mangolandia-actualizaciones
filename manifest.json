@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.142",
+    "version":  "1.0.143",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -401,14 +401,14 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.1.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.1.0.jar",
-                         "sha256":  "e325a29928b25416954f78370a1744ad6197ac799b001c1b1ff1223d0f5e1761",
-                         "tamano":  1462753
+                         "sha256":  "27199bf8693a4009f73accebac8c0d85160de65345d110d03b4cd89f274540bb",
+                         "tamano":  1484375
                      },
                      {
-                         "origen":  "mods/mangolandia-navidad-0.4.1.jar",
-                         "destino":  "mods/mangolandia-navidad-0.4.1.jar",
-                         "sha256":  "e16b00cf2f9b2b2c8178fb959bb5453e68d3a5e6be10961b7a37dae14f3f7a05",
-                         "tamano":  2343868
+                         "origen":  "mods/mangolandia-navidad-0.5.0.jar",
+                         "destino":  "mods/mangolandia-navidad-0.5.0.jar",
+                         "sha256":  "4b4f114f3a939179cb45173415748ad7e54de142ad6362780bc0ee450b59ae01",
+                         "tamano":  2376151
                      },
                      {
                          "origen":  "mods/mangolandia-pings-0.1.0.jar",
@@ -467,8 +467,8 @@
                      {
                          "origen":  "mods/mangolandia-zonas-0.1.0.jar",
                          "destino":  "mods/mangolandia-zonas-0.1.0.jar",
-                         "sha256":  "29649d2971c77c3d88d8acb453c2e7481262c714d0b2bf9d4a32825a1218bce0",
-                         "tamano":  44134
+                         "sha256":  "550ac94a45dbd1caea5f9032dc451a54a2d485f760f09ad24e1c14934d274bad",
+                         "tamano":  45328
                      },
                      {
                          "origen":  "mods/mcw-doors-1.1.5-mc1.20.1forge.jar",
