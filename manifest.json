@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.148",
+    "version":  "1.0.149",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -133,6 +133,12 @@
                          "destino":  "mods/cosmeticarmorreworked-1.20.1-v1a.jar",
                          "sha256":  "c790e8671625b05ec0aa19272e0ea74ea95619f953e3c6f39a6736af0d386804",
                          "tamano":  88752
+                     },
+                     {
+                         "origen":  "mods/cpa-5.9.10-forge+1.20.1.jar",
+                         "destino":  "mods/cpa-5.9.10-forge+1.20.1.jar",
+                         "sha256":  "c221c4180adfc31bca21dbcd33c30eb6bbfd8606b50204362434b8f5bda082b4",
+                         "tamano":  982707
                      },
                      {
                          "origen":  "mods/curios-forge-5.14.1+1.20.1.jar",
@@ -407,8 +413,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.2.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.2.0.jar",
-                         "sha256":  "9e806c420525b95e6b71057a842a321f01afd2c30775b38769a1a598cd1dbb81",
-                         "tamano":  1809502
+                         "sha256":  "61e02948b1083584b71274b6148d12a8c667e12a0168f55e2836692b1aea22f7",
+                         "tamano":  1810731
                      },
                      {
                          "origen":  "mods/mangolandia-navidad-0.5.0.jar",
