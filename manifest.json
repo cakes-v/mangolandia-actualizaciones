@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.150",
+    "version":  "1.0.151",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -377,14 +377,14 @@
                      {
                          "origen":  "mods/mangolandia-jefes-0.1.0.jar",
                          "destino":  "mods/mangolandia-jefes-0.1.0.jar",
-                         "sha256":  "1531c96a28fcf3706542df17413f8fe9e9f5aa3b91b926b6071ddcd4abb15825",
-                         "tamano":  53098744
+                         "sha256":  "0a33acbda9af013c1a859b36377f561dabae29d9c767182ea7d468a35ef12b35",
+                         "tamano":  53099037
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.4.3.jar",
                          "destino":  "mods/mangolandia-mangopad-0.4.3.jar",
-                         "sha256":  "db58bc2c053ed40de09051a5cc052e0e2ce0400a1f8f270ffc16ae31f147e9c9",
-                         "tamano":  3101605
+                         "sha256":  "1c29e35fdc53ec9d291384969a6f455556d70f2427a3f1e33d1243eddec0764c",
+                         "tamano":  3106431
                      },
                      {
                          "origen":  "mods/mangolandia-manguitox-0.1.0.jar",
@@ -401,7 +401,7 @@
                      {
                          "origen":  "mods/mangolandia-minerales-0.1.0.jar",
                          "destino":  "mods/mangolandia-minerales-0.1.0.jar",
-                         "sha256":  "3b62580943976dbe1ea6ad447e6e93f472b889327cfa3af83b0fb1bac94cab76",
+                         "sha256":  "4a1086640f596f30969c95612b04a6352cefb54563f4f207d67e7f2a6aa6c671",
                          "tamano":  170040
                      },
                      {
@@ -413,8 +413,8 @@
                      {
                          "origen":  "mods/mangolandia-misiones-0.2.0.jar",
                          "destino":  "mods/mangolandia-misiones-0.2.0.jar",
-                         "sha256":  "ae8ce218874dc9342fe3a2d4daf94b92296101551e28d8d4b09818da83fe6d00",
-                         "tamano":  1811494
+                         "sha256":  "e4893aa62d6baf3afd0443518ab78d551acf23f73c71f73fe70b9048ae4518a5",
+                         "tamano":  1815876
                      },
                      {
                          "origen":  "mods/mangolandia-navidad-0.5.0.jar",
