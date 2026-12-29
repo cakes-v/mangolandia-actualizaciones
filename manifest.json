@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.151",
+    "version":  "1.0.152",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -411,10 +411,10 @@
                          "tamano":  3885495
                      },
                      {
-                         "origen":  "mods/mangolandia-misiones-0.2.0.jar",
-                         "destino":  "mods/mangolandia-misiones-0.2.0.jar",
-                         "sha256":  "e4893aa62d6baf3afd0443518ab78d551acf23f73c71f73fe70b9048ae4518a5",
-                         "tamano":  1815876
+                         "origen":  "mods/mangolandia-misiones-0.2.1.jar",
+                         "destino":  "mods/mangolandia-misiones-0.2.1.jar",
+                         "sha256":  "f19ed02e7c846e4d22e38926b4fedf01e42e84680dd6206778a15e8795223afb",
+                         "tamano":  2259898
                      },
                      {
                          "origen":  "mods/mangolandia-navidad-0.5.0.jar",
@@ -463,6 +463,12 @@
                          "destino":  "mods/mangolandia-stream-0.2.3.jar",
                          "sha256":  "340787bbffbadd413196eae3b87700ba2f3b93142eed4599d1e2fd17519c90a4",
                          "tamano":  127544
+                     },
+                     {
+                         "origen":  "mods/mangolandia-sugerencias-0.1.0.jar",
+                         "destino":  "mods/mangolandia-sugerencias-0.1.0.jar",
+                         "sha256":  "81ceff28ef888a8e7350fe996967ea427ecb4fdf3b893ba02aeb9a1b709f9773",
+                         "tamano":  193775
                      },
                      {
                          "origen":  "mods/mangolandia-tambor-0.1.0.jar",
