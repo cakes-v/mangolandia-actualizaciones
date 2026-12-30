@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.154",
+    "version":  "1.0.155",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -133,12 +133,6 @@
                          "destino":  "mods/cosmeticarmorreworked-1.20.1-v1a.jar",
                          "sha256":  "c790e8671625b05ec0aa19272e0ea74ea95619f953e3c6f39a6736af0d386804",
                          "tamano":  88752
-                     },
-                     {
-                         "origen":  "mods/cpa-5.9.10-forge+1.20.1.jar",
-                         "destino":  "mods/cpa-5.9.10-forge+1.20.1.jar",
-                         "sha256":  "c221c4180adfc31bca21dbcd33c30eb6bbfd8606b50204362434b8f5bda082b4",
-                         "tamano":  982707
                      },
                      {
                          "origen":  "mods/curios-forge-5.14.1+1.20.1.jar",
