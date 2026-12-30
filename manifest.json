@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.156",
+    "version":  "1.0.157",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -399,10 +399,10 @@
                          "tamano":  170040
                      },
                      {
-                         "origen":  "mods/mangolandia-minijuegos-0.5.0.jar",
-                         "destino":  "mods/mangolandia-minijuegos-0.5.0.jar",
-                         "sha256":  "85647824314da604edb68c3a770a4dd18054b71a1fdad37383038cdb4535ca48",
-                         "tamano":  5479310
+                         "origen":  "mods/mangolandia-minijuegos-0.5.1.jar",
+                         "destino":  "mods/mangolandia-minijuegos-0.5.1.jar",
+                         "sha256":  "683fd59db1518861c2e8f3b9d4b7d4c017cd107972a665b456d22149f991d621",
+                         "tamano":  5496405
                      },
                      {
                          "origen":  "mods/mangolandia-misiones-0.4.0.jar",
