@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.162",
+    "version":  "1.0.163",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -381,10 +381,10 @@
                          "tamano":  1505784
                      },
                      {
-                         "origen":  "mods/mangolandia-jefes-0.5.0.jar",
-                         "destino":  "mods/mangolandia-jefes-0.5.0.jar",
-                         "sha256":  "330dad4b52a0d7c08531d745e7e4eeb43dd43579282ed1039ec8f016e35cf076",
-                         "tamano":  63171606
+                         "origen":  "mods/mangolandia-jefes-0.5.1.jar",
+                         "destino":  "mods/mangolandia-jefes-0.5.1.jar",
+                         "sha256":  "74fded1cc72d32f66710c743c12e32614a6af5b43058a6d6b339e1296cafa2c3",
+                         "tamano":  63172608
                      },
                      {
                          "origen":  "mods/mangolandia-mangopad-0.4.3.jar",
@@ -417,10 +417,10 @@
                          "tamano":  5398676
                      },
                      {
-                         "origen":  "mods/mangolandia-misiones-0.6.0.jar",
-                         "destino":  "mods/mangolandia-misiones-0.6.0.jar",
-                         "sha256":  "9c2608ecca3864a0b8bfe00938a09dbc38c81694443f206a8fc59961cc897c1e",
-                         "tamano":  2949356
+                         "origen":  "mods/mangolandia-misiones-0.6.1.jar",
+                         "destino":  "mods/mangolandia-misiones-0.6.1.jar",
+                         "sha256":  "7912de7de50dfe3e83e836250459330407f4fc3ff2d213689eaa414a43056f23",
+                         "tamano":  3163437
                      },
                      {
                          "origen":  "mods/mangolandia-navidad-0.5.0.jar",
