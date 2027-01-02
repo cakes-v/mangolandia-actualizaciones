@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.164",
+    "version":  "1.0.165",
     "descripcion":  "Paquete de prueba de Mangolandia",
     "archivos":  [
                      {
@@ -351,10 +351,10 @@
                          "tamano":  875246
                      },
                      {
-                         "origen":  "mods/mangolandia-efectos-0.1.0.jar",
-                         "destino":  "mods/mangolandia-efectos-0.1.0.jar",
-                         "sha256":  "8aedf9adb7c1bc7a249b977a3ca88fe47dcd4a9d86b58e5b2e5ffa390cabecb3",
-                         "tamano":  392499
+                         "origen":  "mods/mangolandia-efectos-0.1.1.jar",
+                         "destino":  "mods/mangolandia-efectos-0.1.1.jar",
+                         "sha256":  "2ce5585dd2ad94664abfba8a530a84cbf65382e685536afc93a413d423accf84",
+                         "tamano":  399946
                      },
                      {
                          "origen":  "mods/mangolandia-estandarte-0.2.0.jar",
